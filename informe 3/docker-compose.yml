@@ -15,7 +15,7 @@ services:
       - ./tabla_usuario.sql:/docker-entrypoint-initdb.d/tabla_usuario.sql
 
   nodeapp:
-    build: .
+    build: ./backend
     container_name: node_container
     restart: always
     ports:
